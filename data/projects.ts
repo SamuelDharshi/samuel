@@ -19,6 +19,12 @@ export const repoUrl = (p: Project) => `https://github.com/${GITHUB_USER}/${p.sl
 
 export const projects: Project[] = [
   {
+    slug: "Bond", title: "Bond",
+    summary: "Spam pays, humans don't. A small, refundable Bitcoin Cash deposit that stands between a maintainer's inbox and AI slop, enforced by an on-chain CashScript covenant.",
+    tags: ["Web3", "Security"], stack: ["TypeScript", "Bitcoin Cash", "CashScript"],
+    demo: "https://bond.luffyy.tech", date: "2026-11",
+  },
+  {
     slug: "Tenor", title: "Tenor", featured: true,
     summary: "Deliverable USDC/EURC FX forwards on Arc: lock a EUR/USD rate today and settle both currencies in one transaction on your date. Live on Arc mainnet.",
     tags: ["Web3"], stack: ["Arc", "USDC", "EURC", "Circle USYC", "Arc Studio"],
