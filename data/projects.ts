@@ -19,6 +19,12 @@ export const repoUrl = (p: Project) => `https://github.com/${GITHUB_USER}/${p.sl
 
 export const projects: Project[] = [
   {
+    slug: "longcon", title: "The Long Con",
+    summary: "A short game that teaches you to check claims on-chain before you pay. A fictional con artist learns your weak spots, and your Guardian learns the counter-moves from the same Walrus Memory.",
+    tags: ["Agents", "Web3", "Security"], stack: ["TypeScript", "Next.js", "Sui", "Walrus Memory", "Tatum"],
+    demo: "https://longcon.luffyy.tech", date: "2026-11",
+  },
+  {
     slug: "SquadFit", title: "SquadFit",
     summary: "Show up or pay up. Friends put up 2 USDC, race a daily workout with camera-counted reps and a Solana program pays the winners. Runs on devnet.",
     tags: ["Mobile", "Web3"], stack: ["Expo", "Solana", "Anchor", "Supabase", "ElevenLabs"],
