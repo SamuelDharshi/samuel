@@ -19,6 +19,12 @@ export const repoUrl = (p: Project) => `https://github.com/${GITHUB_USER}/${p.sl
 
 export const projects: Project[] = [
   {
+    slug: "SquadFit", title: "SquadFit",
+    summary: "Show up or pay up. Friends put up 2 USDC, race a daily workout with camera-counted reps and a Solana program pays the winners. Runs on devnet.",
+    tags: ["Mobile", "Web3"], stack: ["Expo", "Solana", "Anchor", "Supabase", "ElevenLabs"],
+    demo: "https://squadfit.luffyy.tech", date: "2026-11",
+  },
+  {
     slug: "Bond", title: "Bond",
     summary: "Spam pays, humans don't. A small, refundable Bitcoin Cash deposit that stands between a maintainer's inbox and AI slop, enforced by an on-chain CashScript covenant.",
     tags: ["Web3", "Security"], stack: ["TypeScript", "Bitcoin Cash", "CashScript"],
