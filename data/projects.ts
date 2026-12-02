@@ -245,11 +245,26 @@ export const projects: Project[] = [
     slug: "rms-system-devops", title: "RMS System", summary: "RMS with a Java backend built with Maven, plus a deployed frontend.",
     tags: ["Full Stack"], stack: ["Java", "Maven", "TypeScript"], demo: "https://rms-system-frontend.vercel.app/",
   },
+  {
+    slug: "qore", title: "Evac", featured: true,
+    summary: "Check whether a QoreChain wallet is safe from quantum attacks. Evac shows how an attacker could get in, builds one fix to sign in your own wallet, then replays the attacks to prove it works.",
+    tags: ["Web3", "Security"], stack: ["QoreChain", "ML-DSA-87", "TypeScript"], demo: "https://evac.luffyy.tech", date: "2026-12",
+  },
+  {
+    slug: "ChainCapsule", title: "ChainCapsule",
+    summary: "Decentralized time capsules and dead man's switches on Sui and Walrus.",
+    tags: ["Web3", "Security"], stack: ["Sui", "Walrus", "Move"], demo: "https://chain-capsule.vercel.app", date: "2026-06",
+  },
+  {
+    slug: "MicroHedge", title: "MicroHedge",
+    summary: "Machine-to-machine risk mitigation and micro-prediction market infrastructure for the OKX ecosystem, using x402 payments and TEE wallets on X Layer.",
+    tags: ["Agents", "Web3"], stack: ["X Layer", "x402", "OnchainOS"], date: "2026-08",
+  },
 ];
 
 // Repos on GitHub with no public description yet; shown as a compact list.
 export const moreRepos = [
-  "MicroHedge", "ChainCapsule", "SealFI", "ShadeFi", "Backend-AI", "gamepayx", "attendance-system", "devops", "mini-project", "sih25", "Gen_Ai", "absl-kh", "Webifyy", "Bondedai",
+  "SealFI", "ShadeFi", "Backend-AI", "gamepayx", "attendance-system", "devops", "mini-project", "sih25", "Gen_Ai", "absl-kh", "Webifyy", "Bondedai",
 ];
 
 export const allTags: Tag[] = ["Agents", "Web3", "AI", "Full Stack", "Security", "Mobile"];
