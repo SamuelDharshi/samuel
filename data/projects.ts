@@ -19,6 +19,36 @@ export const repoUrl = (p: Project) => `https://github.com/${GITHUB_USER}/${p.sl
 
 export const projects: Project[] = [
   {
+    slug: "Fidela", title: "Fidela",
+    summary: "A small, refundable bond for bug bounty reports: a deposit you get back for being honest, not for being right. Built on the Fiber Network on Nervos CKB with test money.",
+    tags: ["Web3", "Security"], stack: ["Nervos CKB", "Fiber Network"],
+    date: "2026-12",
+  },
+  {
+    slug: "Find_your_santa", title: "Find Your Santa",
+    summary: "A private, on-chain Secret Santa on Zama fhEVM where your match stays encrypted until you open it.",
+    tags: ["Web3", "Security"], stack: ["fhEVM", "Solidity", "Sepolia"],
+    demo: "https://findyoursanta.luffyy.tech", date: "2026-12",
+  },
+  {
+    slug: "Remittance", title: "Remittance",
+    summary: "Lock today's exchange rate for money you are about to send home. If the rate moves against you, it pays the shortfall in steps, up to a cap. Runs on Solana devnet.",
+    tags: ["Web3"], stack: ["Solana", "pm-AMM"],
+    demo: "https://remittance-mocha.vercel.app", date: "2026-12",
+  },
+  {
+    slug: "Payday", title: "Payday",
+    summary: "An AI agent pays each team member in local stablecoin from your wallet, inside spending limits that the chain enforces. Testnet; mainnet payouts are not live yet.",
+    tags: ["Agents", "Web3"], stack: ["Celo", "ERC-8004", "cNGN"],
+    date: "2026-12",
+  },
+  {
+    slug: "Latch", title: "Latch",
+    summary: "A price lock agent: lock a flight fare or exchange rate for a small fee, and an AI agent pays USDC if the price moves against you. Testnet only.",
+    tags: ["Agents", "Web3"], stack: ["Hedera", "ENS", "x402", "Chainlink"],
+    demo: "https://latch.luffyy.tech", date: "2026-12",
+  },
+  {
     slug: "longcon", title: "The Long Con",
     summary: "A short game that teaches you to check claims on-chain before you pay. A fictional con artist learns your weak spots, and your Guardian learns the counter-moves from the same Walrus Memory.",
     tags: ["Agents", "Web3", "Security"], stack: ["TypeScript", "Next.js", "Sui", "Walrus Memory", "Tatum"],
