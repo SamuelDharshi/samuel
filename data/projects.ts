@@ -43,7 +43,7 @@ export const projects: Project[] = [
     date: "2026-12",
   },
   {
-    slug: "Latch", title: "Latch",
+    slug: "Latch", title: "Latch", featured: true,
     summary: "A price lock agent: lock a flight fare or exchange rate for a small fee, and an AI agent pays USDC if the price moves against you. Testnet only.",
     tags: ["Agents", "Web3"], stack: ["Hedera", "ENS", "x402", "Chainlink"],
     demo: "https://latch.luffyy.tech", date: "2026-12",
