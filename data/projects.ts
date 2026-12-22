@@ -19,6 +19,18 @@ export const repoUrl = (p: Project) => `https://github.com/${GITHUB_USER}/${p.sl
 
 export const projects: Project[] = [
   {
+    slug: "Blastradius", title: "BlastRadius", featured: true,
+    summary: "A cited, repeatable 0-100 risk score built from your Jira incident history, for people and for AI coding agents. Built on Atlassian Forge for Codegeist 2026.",
+    tags: ["Agents", "Security"], stack: ["Atlassian Forge", "Jira", "MCP"],
+    demo: "https://blastradius.luffyy.tech", date: "2026-12",
+  },
+  {
+    slug: "Groundwork", title: "Groundwork",
+    summary: "Real-world jobs paid in your community's token. Pay is locked in a Solana escrow before work starts and released on photo and GPS proof. Android app for Solana Mobile, on devnet.",
+    tags: ["Mobile", "Web3"], stack: ["Solana", "Anchor", "CoinGecko API"],
+    demo: "https://github.com/Lakshmikanth-3/Groundwork/releases/latest", date: "2026-12",
+  },
+  {
     slug: "Fidela", title: "Fidela",
     summary: "A small, refundable bond for bug bounty reports: a deposit you get back for being honest, not for being right. Built on the Fiber Network on Nervos CKB with test money.",
     tags: ["Web3", "Security"], stack: ["Nervos CKB", "Fiber Network"],
