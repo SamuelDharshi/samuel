@@ -19,6 +19,24 @@ export const repoUrl = (p: Project) => `https://github.com/${GITHUB_USER}/${p.sl
 
 export const projects: Project[] = [
   {
+    slug: "Revoke", title: "Revoke",
+    summary: "An allowance for each AI agent that you can take back instantly. A Stellar smart account checks daily budget, per-payment cap, merchant allowlist, rate limit and expiry on every x402 payment. Testnet.",
+    tags: ["Agents", "Web3", "Security"], stack: ["Stellar", "Soroban", "x402"],
+    demo: "https://revoke-stellar.vercel.app", date: "2026-12",
+  },
+  {
+    slug: "Countersign", title: "Countersign",
+    summary: "A multi-agent system that runs a company's month-end close, where nothing is booked or paid until a rule-based gate with no AI in it approves it. Sandbox only.",
+    tags: ["Agents", "Security"], stack: ["AI agents", "TypeScript"],
+    demo: "https://countersign.luffyy.tech", date: "2026-12",
+  },
+  {
+    slug: "AccuKnox", title: "AccuKnox",
+    summary: "A cloud security dashboard built from JSON, with widgets you can add, remove and search.",
+    tags: ["Full Stack", "Security"], stack: ["Next.js", "TypeScript"],
+    demo: "https://accuknox-pi.vercel.app", date: "2026-12",
+  },
+  {
     slug: "Blastradius", title: "BlastRadius", featured: true,
     summary: "A cited, repeatable 0-100 risk score built from your Jira incident history, for people and for AI coding agents. Built on Atlassian Forge for Codegeist 2026.",
     tags: ["Agents", "Security"], stack: ["Atlassian Forge", "Jira", "MCP"],
